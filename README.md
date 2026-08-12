@@ -3,7 +3,8 @@
 
 
 ## 🚀 About Me
-I'm an enthusiastic mechatronic engineer with experience in industrial process automation and project management. I believe in delivering solutions that reflect passion through innovation, creativity, and perseverance.
+Mechatronics Engineer with a Master’s degree in Mechatronics and a specialization in Industrial Automation Project Management. Specialized in mechanical design, engineering analysis, project management, and technical team leadership. Experienced in developing and implementing engineering solutions focused on process optimization, cost reduction, and productivity improvement. Proven track record of leading multidisciplinary teams and managing engineering projects from conceptualization to deployment, successfully integrating CAD/CAE tools, Lean methodologies, and project management frameworks. Complementing my core engineering background, I develop software applications and technological tools focused on digitalization, automation, and process improvement, delivering innovative solutions that drive operational efficiency.
+
 
 ## 🔗 Links
 [![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://app.netlify.com/teams/bluecircuit/sites)
@@ -23,7 +24,7 @@ SolidWorks,Inventor , Autocad Electrical, Protheus
 
 Web developer:
 
-Javascript, HTML, CSS, React
+Javascript, HTML, CSS, React , Node
 
 
 ## Other 
