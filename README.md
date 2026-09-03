@@ -1,37 +1,27 @@
-
-# Hi, I'm Joel Alejandro! 
-
+# Hi, I'm Joel Alejandro! 👋
 
 ## 🚀 About Me
-Mechatronics Engineer with a Master’s degree in Mechatronics and a specialization in Industrial Automation Project Management. Specialized in mechanical design, engineering analysis, project management, and technical team leadership. Experienced in developing and implementing engineering solutions focused on process optimization, cost reduction, and productivity improvement. Proven track record of leading multidisciplinary teams and managing engineering projects from conceptualization to deployment, successfully integrating CAD/CAE tools, Lean methodologies, and project management frameworks. Complementing my core engineering background, I develop software applications and technological tools focused on digitalization, automation, and process improvement, delivering innovative solutions that drive operational efficiency.
+Mechatronics Engineer (M.S.) & Full-Stack / IoT Developer.
 
+I bridge the gap between physical hardware and cloud software:
+* 💻 **Web & SaaS:** React, Next.js, Node.js, Express, MongoDB, PostgreSQL.
+* 🛰️ **IoT & Embedded:** ESP32, C/C++, MQTT, REST APIs, Telemetry systems.
+* ⚙️ **Engineering & Ops:** Process digitalization, Lean methodology, Agile/Jira.
 
 ## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://app.netlify.com/teams/bluecircuit/sites)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joel-alejandro-heredia-59b569156/)
-
-
+[![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAHMEX19)
+[![linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joel-alejandro-heredia-59b569156/)
 
 ## 🛠 Skills
 
-Industrial process automation:
+**Web & Software Development:**
+* JavaScript (ES6+), TypeScript, HTML5, CSS3, React, Next.js, Node.js, Express, MongoDB, PostgreSQL.
 
-RsLogix 500, Studio 5000, Tia Portal
+**IoT & Embedded Systems:**
+* ESP32, C/C++, Microcontrollers, Telemetry, MQTT, RESTful APIs.
 
-Engineering desing:
+**Industrial Automation & Electronics:**
+* RSLogix 500, Studio 5000, TIA Portal, Proteus.
 
-SolidWorks,Inventor , Autocad Electrical, Protheus
-
-Web developer:
-
-Javascript, HTML, CSS, React , Node
-
-
-## Other 
-
-🧠 I'm currently learning web developer skills
-
-📫 How to reach me:  jah190594@gmail.com
-
-
-
+**Engineering Design & CAD/CAM:**
+* SolidWorks, Inventor, AutoCAD Electrical.
