@@ -14,7 +14,7 @@ I bridge the gap between physical hardware, mechanical design, and cloud softwar
 ## 🔗 Links
 [![linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joel-alejandro-heredia-59b569156/)
 [![magnusmt](https://img.shields.io/badge/Magnus_MT-0A192F?style=for-the-badge&logo=web&logoColor=00FFFF)](https://www.magnusmt.com)
-[![portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jahengineering.com)
+[![proyectos](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://magnusmt.com/proyectos)
 [![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAHMEX19)
 
 ## 🛠 Skills
@@ -29,4 +29,4 @@ I bridge the gap between physical hardware, mechanical design, and cloud softwar
 - RSLogix 500, Studio 5000, TIA Portal, Proteus.
 
 **Engineering Design & CAD/CAM:**
-- Autodesk Inventor, SolidWorks, AutoCAD Electrical, Sheet Metal & DFM.
+- Autodesk Inventor, SolidWorks, Sheet Metal & DFM.
